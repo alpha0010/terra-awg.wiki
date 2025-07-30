@@ -33,7 +33,7 @@ Only generate non-spreading biomes.
 
 ![Purity-map](https://github.com/user-attachments/assets/e8693169-0986-45e8-b7ce-9f453b88610b)
 
-# Hardmode
+## Hardmode
 Start with hardmode activated.
 
 ![Hardmode-map](https://github.com/user-attachments/assets/b16c7d2f-7881-4d3f-97ff-e1c93500d7d1)
