@@ -1,0 +1,86 @@
+Most settings can be combined. If multiple secret seeds are simultaneously activated, Terra AWG will prioritize the secret seed with the most game play changes, however the generated world will still contain merged aspects of all selected settings.
+
+## Defaults
+
+![Defaults-map](https://github.com/user-attachments/assets/1b109a74-48e7-484b-b009-e5c46386d562)
+
+## Faded Memories = 0.2
+Apply echo coating to a portion of the world.
+
+![Faded_Memories_0_2-map](https://github.com/user-attachments/assets/eb33ec15-6b19-4e0c-a17a-6815687bc0b5)
+
+## Faded Memories = 0.6
+
+![Faded_Memories_0_6-map](https://github.com/user-attachments/assets/0f023c4d-9767-400a-bb56-eec63785d85c)
+
+## Double Trouble
+Activates "drunk world" secret seed.
+
+![Double_Trouble-map](https://github.com/user-attachments/assets/c8c115fa-38c8-43f9-ab48-66571dc2bb18)
+
+## Shattered
+Break up the world into floating islands.
+
+![Shattered-map](https://github.com/user-attachments/assets/4b92a597-6827-45e2-ac4a-8d0e10e0ca9f)
+
+## Sunken
+Flood the majority of the world surface.
+
+![Sunken-map](https://github.com/user-attachments/assets/e9e59a65-f410-4f1d-bb22-2762b7090d67)
+
+## Purity
+Only generate non-spreading biomes.
+
+![Purity-map](https://github.com/user-attachments/assets/e8693169-0986-45e8-b7ce-9f453b88610b)
+
+# Hardmode
+Start with hardmode activated.
+
+![Hardmode-map](https://github.com/user-attachments/assets/b16c7d2f-7881-4d3f-97ff-e1c93500d7d1)
+
+## Biomes = layers
+Biome distribution layout.
+
+![Biome_Layers-map](https://github.com/user-attachments/assets/526a1c5f-8cdd-4573-83fb-fa71bc092b89)
+
+## Biomes = patches
+
+![Biome_Patches-map](https://github.com/user-attachments/assets/c378d5f7-d4bc-48c7-b48a-ace3677d27cc)
+
+## Biomes = patches, Patches Humidity = -0.4
+Tuning options for biome patches.
+
+![Biome_Patches_Humidity__0_4-map](https://github.com/user-attachments/assets/be541ef8-71a8-4ff1-97ee-e91012744449)
+
+## Biomes = patches, Patches Temperature = -0.4
+
+![Biome_Patches_Temperature__0_4-map](https://github.com/user-attachments/assets/d8a566e2-6776-46cd-9ae0-af6a1fa5859d)
+
+## Biomes = patches, Patches Size = 1.5
+How rapidly to transition biomes for biome patches.
+
+![Biome_Patches_Size_1_5-map](https://github.com/user-attachments/assets/f1ad8397-72b9-4026-a04e-a1aef0132dd9)
+
+## Celebration
+Activates "celebrationmk10" secret seed.
+
+![Celebration-map](https://github.com/user-attachments/assets/c4cc149d-d851-424e-803f-614508ec85ee)
+
+## Hive Queen
+Activates "not the bees" secret seed.
+
+![Hive_Queen-map](https://github.com/user-attachments/assets/6960efe7-20c6-449d-9517-98294ee98a56)
+
+## For The Worthy
+Activates "for the worthy" secret seed.
+
+![For_The_Worthy-map](https://github.com/user-attachments/assets/fc5c8697-104a-437f-b9fe-d4a7de467db0)
+
+## Surface Amplitude = 0.1
+Controls how flat/mountainous to generate surface terrain.
+
+![Surface_Amplitude_0_1-map](https://github.com/user-attachments/assets/c4bb248b-a0e5-49a4-bb63-4a3f3d9bf71d)
+
+## Surface Amplitude = 2.5
+
+![Surface_Amplitude_2_5-map](https://github.com/user-attachments/assets/29e274fc-8ed6-445b-b691-9ac43acc194d)
