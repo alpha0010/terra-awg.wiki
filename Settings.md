@@ -81,7 +81,7 @@ Organize biomes and loot for an underworld spawn.
 
 ![Ascent-map](https://github.com/user-attachments/assets/ba2ff070-123a-45a5-9627-fcc5aa26ae3d)
 
-# Don't Dig Up
+## Don't Dig Up
 Activates "dont dig up" secret seed.
 
 ![Dont_Dig_Up-map](https://github.com/user-attachments/assets/0f45e05c-5087-4a73-afce-5a5853399068)
