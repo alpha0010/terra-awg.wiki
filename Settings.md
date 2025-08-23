@@ -64,7 +64,7 @@ How rapidly to transition biomes for biome patches.
 ## Celebration
 Activates "celebrationmk10" secret seed.
 
-![Celebration-map](https://github.com/user-attachments/assets/c4cc149d-d851-424e-803f-614508ec85ee)
+![Celebration-map](https://github.com/user-attachments/assets/c1ba0852-6051-43be-8fc9-efdac2c26bc1)
 
 ## Hive Queen
 Activates "not the bees" secret seed.
@@ -75,6 +75,16 @@ Activates "not the bees" secret seed.
 Activates "for the worthy" secret seed.
 
 ![For_The_Worthy-map](https://github.com/user-attachments/assets/fc5c8697-104a-437f-b9fe-d4a7de467db0)
+
+## Ascent
+Organize biomes and loot for an underworld spawn.
+
+![Ascent-map](https://github.com/user-attachments/assets/ba2ff070-123a-45a5-9627-fcc5aa26ae3d)
+
+# Don't Dig Up
+Activates "dont dig up" secret seed.
+
+![Dont_Dig_Up-map](https://github.com/user-attachments/assets/0f45e05c-5087-4a73-afce-5a5853399068)
 
 ## Surface Amplitude = 0.1
 Controls how flat/mountainous to generate surface terrain.
