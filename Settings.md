@@ -23,10 +23,20 @@ Break up the world into floating islands.
 
 ![Shattered-map](https://github.com/user-attachments/assets/4b92a597-6827-45e2-ac4a-8d0e10e0ca9f)
 
+## Jagged Rocks
+Score the world with chasms.
+
+![Jagged_Rocks-map](https://github.com/user-attachments/assets/3a52014d-c1bd-4e6d-bc74-ebc6952b53e6)
+
 ## Sunken
 Flood the majority of the world surface.
 
 ![Sunken-map](https://github.com/user-attachments/assets/e9e59a65-f410-4f1d-bb22-2762b7090d67)
+
+## Tundra
+Frozen themed world.
+
+![Tundra-map](https://github.com/user-attachments/assets/6c615028-3570-46d5-ae97-b097eca2d043)
 
 ## Purity
 Only generate non-spreading biomes.
@@ -85,6 +95,11 @@ Organize biomes and loot for an underworld spawn.
 Activates "dont dig up" secret seed.
 
 ![Dont_Dig_Up-map](https://github.com/user-attachments/assets/0f45e05c-5087-4a73-afce-5a5853399068)
+
+## Glitched
+Activates "I am error" secret seed.
+
+![Glitched-map](https://github.com/user-attachments/assets/0c149a50-bbdb-4500-bcb8-3a4046a48e49)
 
 ## Surface Amplitude = 0.1
 Controls how flat/mountainous to generate surface terrain.
